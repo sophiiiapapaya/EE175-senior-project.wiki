@@ -2,17 +2,46 @@ OpenCV modules: https://docs.opencv.org/4.x/modules.html
 
 We use Python to be our primary programming language. 
 # Environment and installations
-## git - https://git-scm.com/downloads
-### Common git commands
-```$ git checkout -b [new-branch-name]```
-```$ git pull```
+### git - https://git-scm.com/downloads
+Common git commands: 
+```
+git checkout -b [new-branch-name]
+```
+```
+git pull
+```
+```
+git add .
+```
+```
+git commit -m "[subject]" -m "[description]"
+```
+```
+git push --all
+```
+* Pull requests
+* Merge to branch
 
 
 
-## OpenCV - https://opencv.org/get-started/ 
-`pip3 install opencv-python`
-> 1. [Capture video from camera/file](https://note.nkmk.me/en/python-opencv-videocapture-file-camera/)
-```import cv2 # import OpenCV
+### OpenCV - https://opencv.org/get-started/ 
+```
+pip3 install opencv-python
+```
+
+### JupyterLab - https://jupyter.org/install
+```
+pip install jupyterlab
+```
+Launch with 
+```
+jupyter lab
+```
+
+# Sample codes
+### [Capture video from camera/file](https://note.nkmk.me/en/python-opencv-videocapture-file-camera/)
+```
+import cv2 # import OpenCV
 
 # cv2.VideoCapture(PARAM) 
 #   from file: 'file_path'
@@ -58,4 +87,3 @@ while True:
 cv2.destroyWindow(window_name)
 ```
 
-## JupyterLab
