@@ -2,21 +2,21 @@ OpenCV modules: https://docs.opencv.org/4.x/modules.html
 
 We use Python to be our primary programming language. 
 # Environment and installations
-### git - https://git-scm.com/downloads
+### git
+https://git-scm.com/downloads
 Common git commands: 
+Create a new branch from current branch
 ```
 git checkout -b [new-branch-name]
 ```
+Pull changes from the cloud
 ```
 git pull
 ```
+Commit and push to the cloud
 ```
 git add .
-```
-```
 git commit -m "[subject]" -m "[description]"
-```
-```
 git push --all
 ```
 * Pull requests
