@@ -28,12 +28,14 @@ git push --all
 
 
 
-### OpenCV - https://opencv.org/get-started/ 
+### OpenCV
+https://opencv.org/get-started/ 
 ```
 pip3 install opencv-python
 ```
 
-### JupyterLab - https://jupyter.org/install
+### JupyterLab
+https://jupyter.org/install
 ```
 pip install jupyterlab
 ```
@@ -42,7 +44,8 @@ Launch with
 jupyter lab
 ```
 
-### Tkinter - https://realpython.com/python-gui-tkinter/
+### Tkinter
+https://realpython.com/python-gui-tkinter/
 GUI framework
 
 # Sample codes
