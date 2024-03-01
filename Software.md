@@ -9,6 +9,10 @@ Create a new branch from current branch
 ```
 git checkout -b [new-branch-name]
 ```
+Check local branches that current branch
+```
+git branch
+```
 Pull changes from the cloud
 ```
 git pull
