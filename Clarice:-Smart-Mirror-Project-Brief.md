@@ -11,7 +11,6 @@ The complexity will depend on the following factors:
 # System description
 Figure 1 shows the system block diagram for the smart mirror. 
 
-[Insert SBD]
- 
+<img width="601" alt="image" src="https://github.com/sophiiiapapaya/EE175-senior-project/assets/102562264/529ff118-8792-4f65-909a-316b80fb3164">
  
 The smart mirror consists of a two-way mirror which is reflective on one side and semi-transparent on the other. An LCD screen installed right behind the mirror would allow the LCD screen to display anything wanted in a theatrical setting. The display would be hooked up to a Raspberry Pi microcontroller which can be programmed to display any images, videos, or effects wanted by the director. The housing of the mirror would be designed to carry all components and electronics safely while concealing its identity and abilities when the LCD screen is off. The system would be relatively low-powered and can be sufficiently powered with a power bank that can be recharged before a play. Additionally, the mirror would possess WiFi communication; this would allow any stage design technician to control the mirror’s display live during the play.
