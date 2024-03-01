@@ -26,22 +26,20 @@ git push --all
 * Pull requests
 * Merge to branch
 
-
-
-### OpenCV
-https://opencv.org/get-started/ 
-```
-pip3 install opencv-python
-```
-
 ### JupyterLab
 https://jupyter.org/install
 ```
 pip install jupyterlab
 ```
-Launch with 
+Launch and edit code with 
 ```
 jupyter lab
+```
+
+### OpenCV
+https://opencv.org/get-started/ 
+```
+pip3 install opencv-python
 ```
 
 ### Tkinter
