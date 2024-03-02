@@ -47,7 +47,7 @@ https://realpython.com/python-gui-tkinter/
 GUI framework
 
 # Sample codes
-### [Capture video from camera/file](https://note.nkmk.me/en/python-opencv-videocapture-file-camera/)
+### Source: [Capture video from camera/file](https://note.nkmk.me/en/python-opencv-videocapture-file-camera/)
 ```
 import cv2 # import OpenCV
 
