@@ -47,3 +47,9 @@ https://realpython.com/python-gui-tkinter/
 GUI framework
 
 [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkButton) is used for flexible button appearance in the project.
+```
+pip3 install CustomTkinter
+```
+```
+pip3 install Pillow
+```
