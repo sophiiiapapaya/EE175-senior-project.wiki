@@ -8,4 +8,4 @@ To start running the program, there are several things to install. Here is a lis
 
 May also need: brew
 
-The **commands** are posted under the [**Software**]() page
+The **commands** are posted under the [**Software**](https://github.com/sophiiiapapaya/EE175-senior-project/wiki/Software) page
