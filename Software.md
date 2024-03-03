@@ -45,3 +45,5 @@ pip3 install opencv-python
 ### Tkinter
 https://realpython.com/python-gui-tkinter/
 GUI framework
+
+[CustomTkinter](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkButton) is used for flexible button appearance in the project.
