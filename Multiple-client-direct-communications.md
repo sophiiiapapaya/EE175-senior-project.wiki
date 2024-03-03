@@ -32,4 +32,8 @@ The two client devices in this project are named gui_client and end_client
     # User is able to input a desired hostname until they click on the button below
 ```
 
+### end_device_client.py
+```
 
+
+```
