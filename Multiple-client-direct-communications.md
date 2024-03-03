@@ -21,12 +21,15 @@ The two client devices in this project are named gui_client and end_client
 ### gui_client.py
 ```
     end_device_hostname = end_device_client.end_device_hostname()
+
     # create an Entry widget
     entry_hostname = tk.Entry(window) # create an Entry widget
     entry_hostname.pack()
-    # User is able to input a desired hostname
+
     # the line below is for quicker connection. It auto fills the end device hostname to the Entry box
     entry_hostname.insert(0, end_device_hostname)
+
+    # User is able to input a desired hostname until they click on the button below
 ```
 
 
