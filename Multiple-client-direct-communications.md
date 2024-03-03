@@ -16,7 +16,17 @@ For two clients to communicate directly, they typically need to be connected to 
 
 In summary, while connecting to the same network is a prerequisite, additional configuration may be necessary depending on the network setup and requirements of the communication protocol. For simple communication within a local network, as long as the clients can reach each other's IP addresses and the necessary ports are open, direct communication should work.
 
+The two client devices in this project are named gui_client and end_client
 
-
+### gui_client.py
+```
+    end_device_hostname = end_device_client.end_device_hostname()
+    # create an Entry widget
+    entry_hostname = tk.Entry(window) # create an Entry widget
+    entry_hostname.pack()
+    # User is able to input a desired hostname
+    # the line below is for quicker connection. It auto fills the end device hostname to the Entry box
+    entry_hostname.insert(0, end_device_hostname)
+```
 
 
