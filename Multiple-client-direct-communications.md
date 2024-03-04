@@ -19,11 +19,11 @@ In summary, while connecting to the same network is a prerequisite, additional c
 # Operation sequence
 To ensure that the communication between the two clients works correctly, you need to follow a specific sequence when running the files. Here's the recommended sequence:
 
-1. Start the end device client (end_device_client.py): Since the end device client waits for incoming connections, it should be started first to ensure it's ready to accept connections from the GUI client.
+1. *Start the end device client (end_device_client.py)*: Since the end device client waits for incoming connections, it should be started first to ensure it's ready to accept connections from the GUI client.
 
-2. Run the main script (main.py): The main script orchestrates the execution of the GUI client and passes any necessary information, such as the hostname, to it.
+2. *Run the main script (main.py)*: The main script orchestrates the execution of the GUI client and passes any necessary information, such as the hostname, to it.
 
-3. Start the GUI client (gui_client.py): The GUI client initiates the communication and sends messages to the end device client. It should be started after the end device client is running and the main script is executed to ensure proper communication.
+3. *Start the GUI client (gui_client.py)*: The GUI client initiates the communication and sends messages to the end device client. It should be started after the end device client is running and the main script is executed to ensure proper communication.
 
 Following this sequence ensures that the end device client is ready to accept connections when the GUI client attempts to connect. This sequence allows for a smooth flow of communication between the two clients.
 
