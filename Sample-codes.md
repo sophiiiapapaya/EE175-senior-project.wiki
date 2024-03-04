@@ -48,6 +48,7 @@ cv2.destroyWindow(window_name)
 ```
 
 ### Pause current video
+With reference to [OpenCV Documentation](https://docs.opencv.org/3.4/d7/dfc/group__highgui.html#ga5628525ad33f52eab17feebcfba38bd7) for cv::waitKey(delay), when delay <= 0 will cause to the function to wait infinitely for a key event.
 ```
 import cv2
 cap = cv2.VideoCapture(0) # getting video from webcam
