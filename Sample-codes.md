@@ -46,3 +46,17 @@ while cap.isOpened():
 cap.release()
 cv2.destroyAllWindows()
 ```
+# Socket 
+*Client-server communication*
+The server socket listens to incoming connection. (Raspberry Pi 4 in our project)
+
+The client socket(s) connect to the server with specific IP_address and the same port. (Operator control station in out project)
+### Client.py
+```
+import socket
+
+# Create a client socket
+client_socket = socket.socket()
+
+
+```
