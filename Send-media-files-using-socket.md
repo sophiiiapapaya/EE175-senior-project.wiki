@@ -1,3 +1,17 @@
+## Previous attempts
+I tried to `cv2.VideoCapture(file)` the media, pack the data, and send it to the server. This may cause some issues. 
+
+* This approach sends frame-by-frame
+1. Only limited frames are transmitted
+2. Playback at the server is not entirely synchronized with the client
+3. Long runtime
+
+* Video transmission and playback happen simultaneously.  
+
+Some may have resulted from bugs in the program and we could not trace down the lines of code. 
+
+Below is another approach that may solve many issues:
+
 # Sending .mp4 from client to server
 Server.py
 ```
