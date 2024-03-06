@@ -4,14 +4,20 @@ We use Python to be our primary programming language.
 # Environment and installations
 ### git
 https://git-scm.com/downloads
+
 Common git commands: 
-Create a new branch from current branch
+
+Create a new branch from the current branch
 ```
-git checkout -b [new-branch-name]
+git checkout -b new-branch-name
 ```
-Check local branches that current branch
+Check local branches 
 ```
 git branch
+```
+Switch branches
+```
+git switch branch-name
 ```
 Pull changes from the cloud
 ```
@@ -46,6 +52,7 @@ pip3 install opencv-python
 
 ### Tkinter
 https://realpython.com/python-gui-tkinter/
+
 GUI framework
 
 [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkButton) is used for flexible button appearance in the project.
