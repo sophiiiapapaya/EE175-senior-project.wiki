@@ -5,7 +5,7 @@ We use Python to be our primary programming language.
 ### git
 https://git-scm.com/downloads
 
-Optional: GitHub Desktop (user interface. See changes and history, switch branches, pull/commit/push with simple click)
+**Optional:** GitHub Desktop (user interface. See changes and history, switch branches, pull/commit/push with simple click)
 
 Common git commands: 
 
