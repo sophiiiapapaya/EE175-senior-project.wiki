@@ -1,7 +1,7 @@
 # OpenCV
 ### Source: [Capture video from camera/file](https://note.nkmk.me/en/python-opencv-videocapture-file-camera/)
 
-`file_path = 0` Pass in 0 to start livestreams. Unlike files, the camera has no current position always returns 0.
+`file_path = 0` Pass 0 in `cv2.VideoCapture(file_path)` to start livestreams. Unlike files, the camera has no current position always returns 0.
 
 
 `file_path = 'data/temp/sample_video.mp4'` Pass in a file path to playback the opened/prerecorded file
