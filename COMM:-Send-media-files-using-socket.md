@@ -94,8 +94,13 @@ start = os.curdir
 self.relative_path = os.path.relpath(path, start) 
 
 print(path)
+# /Users/sophiawu/Documents/GitHub/EE175-senior-project/sample-media/sample-vid-3.mp4
+
 print(start)
+# /Users/sophiawu/Documents/GitHub/EE175-senior-project/
+
 print(self.relative_path)
+# sample-media/sample-vid-3.mp4
             
 file_name, file_type = self.get_filename_ext(self.relative_path)
 ```
@@ -104,17 +109,6 @@ Relative path sent to server within `def send_to_end_device(self)`:
 self.client_socket.sendall(self.relative_path.encode('utf-8'))
             
 cap = cv2.VideoCapture(self.relative_path)
-```
-Result:
-```
-# print(path)
-/Users/sophiawu/Documents/GitHub/EE175-senior-project/sample-media/sample-vid-3.mp4
-
-# print(start)
-/Users/sophiawu/Documents/GitHub/EE175-senior-project/
-
-# print(self.relative_path)
-sample-media/sample-vid-3.mp4
 ```
 
 # References
