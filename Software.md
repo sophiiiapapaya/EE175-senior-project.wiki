@@ -28,6 +28,8 @@ git push --all
 
 ### JupyterLab
 https://jupyter.org/install
+
+The branch automatically switches with git commands
 ```
 pip install jupyterlab
 ```
