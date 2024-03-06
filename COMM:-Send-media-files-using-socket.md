@@ -108,12 +108,13 @@ cap = cv2.VideoCapture(self.relative_path)
 Result:
 ```
 # print(path)
-
+/Users/sophiawu/Documents/GitHub/EE175-senior-project/sample-media/sample-vid-3.mp4
 
 # print(start)
-
+/Users/sophiawu/Documents/GitHub/EE175-senior-project/
 
 # print(self.relative_path)
+sample-media/sample-vid-3.mp4
 ```
 
 # References
