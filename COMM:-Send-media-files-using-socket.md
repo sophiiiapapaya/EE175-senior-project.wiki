@@ -82,6 +82,8 @@ s.close()
 ```
 Within `def pb_action(self)`:
 ```Python
+# import os
+
 # Get file path from cloud_file array
 self.sending_path = self.cloud_file.get_files()[index]   
  
@@ -106,6 +108,8 @@ file_name, file_type = self.get_filename_ext(self.relative_path)
 ```
 Relative path sent to server within `def send_to_end_device(self)`:
 ```Python
+# import cv2
+
 self.client_socket.sendall(self.relative_path.encode('utf-8'))
             
 cap = cv2.VideoCapture(self.relative_path)
