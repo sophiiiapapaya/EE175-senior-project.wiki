@@ -21,7 +21,7 @@ from socket import socket, gethostname
 
 s = socket()
 host = gethostname()
-port = 3399
+port = 12345
 s.bind((host, port))
 s.listen(5)
 n = 0
@@ -66,7 +66,7 @@ from socket import socket, gethostname, SHUT_WR
 
 s = socket()
 host = gethostname()
-port = 3399
+port = 12345
 
 s.connect((host, port))
 
