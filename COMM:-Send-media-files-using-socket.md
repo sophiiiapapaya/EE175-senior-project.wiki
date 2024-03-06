@@ -16,7 +16,7 @@ Below is another approach that may solve many issues. However, it needs further 
 [FTP](https://www.geeksforgeeks.org/file-transfer-protocol-ftp-in-application-layer/) (File Transfer Protocol) is a network protocol for transmitting files between computers over Transmission Control Protocol/Internet Protocol ([TCP/IP](https://www.geeksforgeeks.org/tcp-ip-model/)) connections.
 
 ## Server.py (Raspberry Pi 4 or other devices)
-```
+```Python
 from socket import socket, gethostname
 
 s = socket()
@@ -54,12 +54,12 @@ while True:
 s.close()
 ```
 Receives video path from client. File path is set to relative path '/sample-media/filename.mp4'). Therefore, file needs to be saved in the same relative directory. 
-```
+```Python
 video_path = receive_video_path(client_socket)
 cap = cv2.VideoCapture(video_path)
 ```
 ## Client.py (operator control station)
-```
+```Python
 #!/usr/bin/python3
 
 from socket import socket, gethostname, SHUT_WR
@@ -81,7 +81,7 @@ print("Done sending..")
 s.close()
 ```
 Within `def pb_action(self)`:
-```
+```Python
 # Get file path from cloud_file array
 self.sending_path = self.cloud_file.get_files()[index]   
  
@@ -105,7 +105,7 @@ print(self.relative_path)
 file_name, file_type = self.get_filename_ext(self.relative_path)
 ```
 Relative path sent to server within `def send_to_end_device(self)`:
-```
+```Python
 self.client_socket.sendall(self.relative_path.encode('utf-8'))
             
 cap = cv2.VideoCapture(self.relative_path)
