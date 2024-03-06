@@ -13,6 +13,8 @@ Some may have resulted from bugs in the program and we could not trace down the 
 Below is another approach that may solve many issues. However, it needs further development with live streams. 
 
 # Sending .mp4 from client to server
+[FTP](https://www.geeksforgeeks.org/file-transfer-protocol-ftp-in-application-layer/) (File Transfer Protocol) is a network protocol for transmitting files between computers over Transmission Control Protocol/Internet Protocol ([TCP/IP](https://www.geeksforgeeks.org/tcp-ip-model/)) connections.
+
 Server.py
 ```
 from socket import socket, gethostname
