@@ -10,7 +10,7 @@ I tried to `cv2.VideoCapture(file)` the media, pack the data, and send it to the
 
 Some may have resulted from bugs in the program and we could not trace down the lines of code. 
 
-Below is another approach that may solve many issues:
+Below is another approach that may solve many issues. However, it needs further development with live streams. 
 
 # Sending .mp4 from client to server
 Server.py
