@@ -1,12 +1,13 @@
 # OpenCV
 ### Source: [Capture video from camera/file](https://note.nkmk.me/en/python-opencv-videocapture-file-camera/)
+
+Pass in 0 to start livestreams
+`file_path = 0 # Unlike files, the camera has no current position always returns 0.`
+Pass in a file path to playback the opened file
+`file_path = 'data/temp/sample_video.mp4' # prerecorded files`
 ```
 import cv2 # import OpenCV
 
-# Pass in 0 to start livestreams
-file_path = 0 # Unlike files, the camera has no current position always returns 0.
-# Pass in a file path to playback the opened file
-file_path = 'data/temp/sample_video.mp4' # prerecorded files
 cap = cv2.VideoCapture(file_path)
 
 ...
