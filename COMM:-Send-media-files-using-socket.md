@@ -77,4 +77,8 @@ s.close()
 ```
 
 # References
+[Transfer video over sockets from multiple clients](https://pyshine.com/Socket-Programming-with-multiple-clients/)
+
+[Socket programming to send and receive webcam video](https://pyshine.com/Socket-programming-and-openc/)
+
 [Forum: send .mp4 files over sockets in python3](https://stackoverflow.com/questions/54388823/sending-a-mp4-file-over-sockets-in-python3)
