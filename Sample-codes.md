@@ -6,8 +6,8 @@
 
 `file_path = 'data/temp/sample_video.mp4'` Pass in a file path to playback the opened/prerecorded file
 
-```
-import cv2 # import OpenCV
+```Python
+import cv2 # OpenCV
 
 cap = cv2.VideoCapture(file_path)
 
@@ -30,8 +30,7 @@ if key == ord('q'):
 
 ### Pause current video
 With reference to [OpenCV Documentation](https://docs.opencv.org/3.4/d7/dfc/group__highgui.html#ga5628525ad33f52eab17feebcfba38bd7) for cv::waitKey(delay), when delay <= 0 will cause to the function to wait infinitely for a key event.
-```
-import cv2
+```Python
 cap = cv2.VideoCapture(0) # getting video from webcam
 while cap.isOpened():
     ret, img = cap.read()
@@ -53,7 +52,7 @@ The server socket listens to incoming connection. (Raspberry Pi 4 in our project
 
 The client socket(s) connect to the server with specific IP_address and the same port. (Operator control station in out project)
 ### Client.py
-```
+```Python
 import socket
 
 # Create a client socket
@@ -71,7 +70,7 @@ One of the native Python GUI frameworks. Flexible and style matches OS.
 * Label
 
 ### Widget: Frame
-```
+```Python
 import tkinter as tk
 
 frame = tk.Frame(master=parent, text="")
