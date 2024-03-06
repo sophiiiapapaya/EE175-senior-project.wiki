@@ -26,7 +26,7 @@ git pull
 Commit and push to the cloud
 ```
 git add .
-git commit -m "[subject]" -m "[description]"
+git commit -m "subject" -m "description"
 git push --all
 ```
 * Pull requests
