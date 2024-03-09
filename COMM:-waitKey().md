@@ -7,5 +7,5 @@ From the [doc](https://docs.opencv.org/2.4/modules/highgui/doc/user_interface.ht
 
 So, if you use waitKey(0) you see a still image until you actually press something while for waitKey(1) the function will show a frame for at least 1 ms only.
 
-## References
+# References
 1. [Difference in output with waitKey(0) and waitKey(1)](https://stackoverflow.com/questions/51143458/difference-in-output-with-waitkey0-and-waitkey1)
