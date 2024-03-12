@@ -9,3 +9,5 @@ So, if you use waitKey(0) you see a still image until you actually press somethi
 
 # References
 1. [Difference in output with waitKey(0) and waitKey(1)](https://stackoverflow.com/questions/51143458/difference-in-output-with-waitkey0-and-waitkey1)
+2. https://www.tutorialspoint.com/python/python_daemon_threads.htm
+3. https://github.com/SihabSahariar/Multi-threading-OpenCV-
