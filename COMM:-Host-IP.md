@@ -17,4 +17,9 @@ print(server_ip)
 
 * **`text=True`**: file objects for stdin, stdout and stderr are opened in text mode.
 
-* Without `.stdout`, the program would not print the captured output. Without `.strip()`, the output would end with newline. 
+* Without **`.stdout`** the program would not print the captured output. (`stdout` is a bytes sequence, or a string if [run()](https://docs.python.org/3/library/subprocess.html#subprocess.run) was called with text=True. None if stdout was not captured.)
+
+* Without **`.strip()`**, the output would end with newline. 
+
+# References
+* [[subprocess](https://docs.python.org/3/library/subprocess.html#module-subprocess) — Subprocess management](https://docs.python.org/3/library/subprocess.html#module-subprocess)
