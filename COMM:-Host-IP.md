@@ -12,6 +12,9 @@ server_ip = subprocess.run(['hostname', '-I'], capture_output=True, text=True).s
 print(server_ip)
 ```
 The first argument `['hostname', '-I']` is the command we need the terminal to run which is the command that returns the host IP in Raspberry Pi OS. 
+
 `capture_output=True`: stdout and stderr will be captured. 
+
 `text=True`: file objects for stdin, stdout and stderr are opened in text mode.
+
 Without `.stdout`, the program would not print the captured output. Without `.strip()`, the output would end with newline. 
