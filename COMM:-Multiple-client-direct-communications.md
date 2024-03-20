@@ -30,9 +30,9 @@ Following this sequence ensures that the end device client is ready to accept co
 
 The two client devices in this project are named gui_client and end_client
 
-### gui_client.py
-```
-    end_device_hostname = end_device_client.end_device_hostname()
+### client.py (GUI)
+```Python3
+import tkinter as tk
 
     # create an Entry widget
     entry_hostname = tk.Entry(window) # create an Entry widget
@@ -44,7 +44,7 @@ The two client devices in this project are named gui_client and end_client
     # User is able to input a desired hostname until they click on the button below
 ```
 
-### end_device_client.py
+### server.py (end_device/RP4)
 ```
 
 
