@@ -22,4 +22,4 @@ print(server_ip)
 * Without **`.strip()`**, the output would end with newline. 
 
 # References
-* [[subprocess](https://docs.python.org/3/library/subprocess.html#module-subprocess) — Subprocess management](https://docs.python.org/3/library/subprocess.html#module-subprocess)
+* [subprocess — Subprocess management](https://docs.python.org/3/library/subprocess.html#module-subprocess)
