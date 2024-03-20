@@ -1,11 +1,13 @@
 The "mirror" acts as a server and receives files and commands wirelessly. The mirror and most devices have dynamic IP addresses. That requires retrieving its host IP when the program starts running and it being available and recognized by the client before it listens and accepts connections from client(s).
 
 The IP address of Raspberry Pi 4 cannot be obtained with
-```
+```Python3
+import socket
+
 server_ip = socket.gethostbyname(hostname)
 ```
 It will return 127.0.1.1 (or 127.0.0.1) which only listens to local connection. 
-```
+```Python3
 import os, subprocess
 
 server_ip = subprocess.run(['hostname', '-I'], capture_output=True, text=True).stdout.strip()
